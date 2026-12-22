@@ -1,0 +1,7 @@
+# 사용자 PIN 해시, 서명, 결재 기록은 올리지 않습니다
+data/
+# 서명과 개인정보가 든 결재 문서도 올리지 않습니다
+output/
+node_modules/
+.DS_Store
+*.tmp

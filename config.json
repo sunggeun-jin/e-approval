@@ -1,0 +1,12 @@
+{
+  "companyName": "우리 회사",
+  "host": "0.0.0.0",
+  "port": 8080,
+  "templatesDir": "form",
+  "outputDir": "output",
+  "seedUsers": [
+    { "id": "ceo", "name": "대표", "role": "대표", "pin": "0000" },
+    { "id": "manager", "name": "담당자", "role": "담당", "pin": "1111" },
+    { "id": "staff", "name": "직원", "role": "직원", "pin": "2222" }
+  ]
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>전자결재</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header id="top" class="noprint" hidden>
+    <a class="brand" href="#/">전자결재</a>
+    <nav>
+      <a href="#/" data-nav="home">결재함</a>
+      <a href="#/new" data-nav="new">새 문서</a>
+      <a href="#/settings" data-nav="settings">내 설정</a>
+      <a href="#/admin" data-nav="admin" id="nav-admin" hidden>사용자 관리</a>
+    </nav>
+    <span class="who" id="who"></span>
+    <button class="ghost" id="logout">로그아웃</button>
+  </header>
+  <div id="banner" class="banner noprint" hidden></div>
+  <main id="main"></main>
+  <div id="toast" class="toast" hidden></div>
+  <script src="/md.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
